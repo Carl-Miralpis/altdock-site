@@ -11,13 +11,13 @@
 <header><div class="wrap">
 <a class="brand" href="#top"><img src="logo.svg" alt="">altdock</a>
 <nav aria-label="Main"><a href="#features">Features</a><a href="#start">How it works</a><a href="#faq">FAQ</a><a href="https://github.com/Carl-Miralpis/altdock-site">GitHub</a></nav>
-<a class="btn pri" href="https://github.com/Carl-Miralpis/altdock-site/releases/latest/download/altdock-1_10_1-setup.exe">Download</a>
+<a class="btn pri" href="https://github.com/Carl-Miralpis/altdock-site/releases/latest" data-dl>Download</a>
 </div></header>
 <main id="top">
 <div class="wrap hero">
 <h1>Run every Roblox account from one window.</h1>
 <p class="lede">altdock launches your accounts together, keeps them from idling out, lines the windows up, and pings your Discord when one drops.</p>
-<div class="cta"><a class="btn pri" href="https://github.com/Carl-Miralpis/altdock-site/releases/latest/download/altdock-1_10_1-setup.exe">Download for Windows (v1.10.1)</a><a class="btn" href="https://github.com/Carl-Miralpis/altdock-site">View on GitHub</a></div>
+<div class="cta"><a class="btn pri" href="https://github.com/Carl-Miralpis/altdock-site/releases/latest" data-dl>Download for Windows<span data-ver></span></a><a class="btn" href="https://github.com/Carl-Miralpis/altdock-site">View on GitHub</a></div>
 <p class="fine">Windows 10 and 11. Not made or endorsed by Roblox.</p>
 <div class="shot" aria-label="The altdock Accounts screen"><div class="app">
 <div class="bar"><img src="logo.svg" alt="" width="26"><b>altdock</b><span class="idle">Idle</span><span class="sp"><span class="mini pri">Start selected (12)</span><span class="mini">Stop all</span><span class="mini">Privacy mode</span><span class="mini">Light mode</span></span></div>
@@ -75,7 +75,22 @@
 <details><summary>Do I need Roblox installed?</summary><p>Yes. altdock starts the Roblox client that is already on your PC.</p></details>
 </div></div></section>
 
-<div class="end"><div class="wrap"><div class="box"><h2>Get altdock and start your accounts together.</h2><a class="btn pri" href="https://github.com/Carl-Miralpis/altdock-site/releases/latest/download/altdock-1_10_1-setup.exe">Download for Windows (v1.10.1)</a></div></div></div>
+<div class="end"><div class="wrap"><div class="box"><h2>Get altdock and start your accounts together.</h2><a class="btn pri" href="https://github.com/Carl-Miralpis/altdock-site/releases/latest" data-dl>Download for Windows<span data-ver></span></a></div></div></div>
 </main>
 <footer><div class="wrap"><p>altdock is an independent project. Roblox is a trademark of Roblox Corporation, which is not affiliated with altdock.</p><span>Made by Carl Von Alexi Miralpis</span></div></footer>
+<script>
+(function () {
+  var api = "https://api.github.com/repos/Carl-Miralpis/altdock-site/releases/latest";
+  fetch(api, { headers: { Accept: "application/vnd.github+json" } })
+    .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
+    .then(function (rel) {
+      var exe = (rel.assets || []).filter(function (a) { return /\.exe$/i.test(a.name); })[0];
+      if (!exe) return;
+      document.querySelectorAll("[data-dl]").forEach(function (el) { el.href = exe.browser_download_url; });
+      var v = String(rel.tag_name || "").replace(/^v?/, "v");
+      document.querySelectorAll("[data-ver]").forEach(function (el) { el.textContent = " (" + v + ")"; });
+    })
+    .catch(function () { /* keep the link to the latest release page */ });
+})();
+</script>
 </body></html>
