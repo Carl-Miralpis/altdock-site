@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>altdock: run all your Roblox accounts from one window</title>
+<meta name="description" content="altdock is a Windows app that launches, arranges and keeps alive several Roblox accounts at once, with Discord alerts when something drops.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><div class="wrap">
+<a class="brand" href="#top"><img src="logo.svg" alt="">altdock</a>
+<nav aria-label="Main"><a href="#features">Features</a><a href="#start">How it works</a><a href="#faq">FAQ</a><a href="https://github.com/Carl-Miralpis/altdock">GitHub</a></nav>
+<a class="btn pri" href="https://github.com/Carl-Miralpis/altdock/releases/latest">Download</a>
+</div></header>
+<main id="top">
+<div class="wrap hero">
+<h1>Run every Roblox account from one window.</h1>
+<p class="lede">altdock launches your accounts together, keeps them from idling out, lines the windows up, and pings your Discord when one drops.</p>
+<div class="cta"><a class="btn pri" href="https://github.com/Carl-Miralpis/altdock/releases/latest">Download for Windows</a><a class="btn" href="https://github.com/Carl-Miralpis/altdock">View on GitHub</a></div>
+<p class="fine">Windows 10 and 11. Not made or endorsed by Roblox.</p>
+<div class="shot" aria-label="The altdock Accounts screen"><div class="app">
+<div class="bar"><img src="logo.svg" alt="" width="26"><b>altdock</b><span class="idle">Idle</span><span class="sp"><span class="mini pri">Start selected (12)</span><span class="mini">Stop all</span><span class="mini">Privacy mode</span><span class="mini">Light mode</span></span></div>
+<div class="rail"><span class="on">Accounts <span>12</span></span><span>Windows</span><span>Performance</span><span>Discord alerts</span><span>Activity</span></div>
+<div class="main"><h2>Accounts</h2>
+<div class="box"><div class="row"><span class="cb"></span><span class="n">Account 01</span><span class="tag">Stored</span><span class="lab">Not running</span></div><div class="row"><span class="cb"></span><span class="n">Account 02</span><span class="tag">Stored</span><span class="lab">Not running</span></div><div class="row"><span class="cb"></span><span class="n">Account 03</span><span class="tag">Stored</span><span class="lab">Not running</span></div><div class="row"><span class="cb"></span><span class="n">Account 04</span><span class="tag">Stored</span><span class="lab">Not running</span></div><div class="row"><span class="cb"></span><span class="n">Account 05</span><span class="tag">Stored</span><span class="lab">Not running</span></div><div class="row"><span class="cb"></span><span class="n">Account 06</span><span class="tag">Stored</span><span class="lab">Not running</span></div><div class="row"><span class="cb"></span><span class="n">Account 07</span><span class="tag">Stored</span><span class="lab">Not running</span></div></div>
+<div class="box"><b>Launch settings</b><div class="lab" style="margin-top:12px">Place ID</div><div class="field">133341016381877</div><div class="lab">Server</div><div class="field">Private server</div><div class="lab">Keep-alive interval (minutes)</div><div class="field">4</div><div class="lab">Keep-alive key</div><div class="field">Space bar</div></div>
+</div></div></div>
+</div>
+
+<section id="features"><div class="wrap">
+<div class="two"><div>
+<h2 class="t">Start the whole group with one click</h2>
+<p>Tick the accounts you want, set the place ID and an optional private server link, and press Start selected. altdock opens a client for each account.</p>
+<p>A keep-alive key press goes out at the interval you choose, so clients are less likely to hit the idle kick. Accounts open in the order you drag them into.</p>
+</div><div class="vis"><div class="lab">Keep-alive interval (minutes)</div><div class="field">4</div><div class="lab">Keep-alive key</div><div class="field">Space bar</div><div class="lab">Server</div><div class="field" style="margin-bottom:0">Private server</div></div></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="two flip"><div>
+<h2 class="t">Windows tiled, not piled</h2>
+<p>Tile, cascade, minimize, restore, jump to the next client, or pull every window onto the screen your mouse is on. Set the number of tile columns, or let altdock pick.</p>
+<p>Global hotkeys work from any program and only touch Roblox windows that altdock started.</p>
+</div><div class="vis"><div class="tiles"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i></div>
+<div class="keys"><kbd>Ctrl+F9</kbd> <span class="lab" style="align-self:center">Tile</span> <kbd>Ctrl+F7</kbd> <span class="lab" style="align-self:center">Cascade</span> <kbd>Ctrl+F12</kbd> <span class="lab" style="align-self:center">Next client</span></div></div></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="two"><div>
+<h2 class="t">Lighter clients, and a heads-up when something breaks</h2>
+<p>Cap the frame rate and turn on simpler graphics for every client. altdock can start each account on Roblox's normal build so the clients stop closing each other.</p>
+<p>Connect a Discord webhook and altdock tells you when a session expires, an account stops, or your internet was down for a few minutes. Privacy mode hides account details while you share your screen.</p>
+</div><div class="vis">
+<div class="sw"><span>Simpler graphics</span><span class="tg"></span></div>
+<div class="sw"><span>FPS cap</span><span style="font:14px var(--mono)">20</span></div>
+<ul class="alerts" style="margin-top:14px"><li><span class="dot"></span>Account 03: session expired</li><li><span class="dot"></span>Internet was down for 4 minutes</li></ul></div></div>
+</div></section>
+
+<section id="start"><div class="wrap">
+<h2 class="t">Up and running in four steps</h2>
+<ol class="steps">
+<li><b>Download</b>Get the latest release from GitHub and unzip it.</li>
+<li><b>Add accounts</b>Use Add account to save each login. altdock stores logins sealed on your PC.</li>
+<li><b>Set the game</b>Paste the place ID, and a private server link if you use one.</li>
+<li><b>Start selected</b>Press the button and let altdock handle the rest.</li>
+</ol></div></section>
+
+<section id="faq"><div class="wrap">
+<h2 class="t">Questions</h2>
+<div class="faq">
+<details><summary>Where are my logins stored?</summary><p>On your own PC, stored sealed. altdock runs locally and has no account of its own to sign up for.</p></details>
+<details><summary>Can Roblox ban me for this?</summary><p>altdock is not made or endorsed by Roblox. Running several accounts at once is your decision. Read Roblox's Terms of Use and use altdock at your own risk.</p></details>
+<details><summary>Why does Windows show a warning when I open it?</summary><p>The app isn't code-signed yet, so SmartScreen may warn you. Only continue if you downloaded it from this project's GitHub releases page. Choose More info, then Run anyway.</p></details>
+<details><summary>Does it work on Mac or Linux?</summary><p>No. altdock is for Windows 10 and 11, because it manages Windows windows and hotkeys.</p></details>
+<details><summary>Do I need Roblox installed?</summary><p>Yes. altdock starts the Roblox client that is already on your PC.</p></details>
+</div></div></section>
+
+<div class="end"><div class="wrap"><div class="box"><h2>Get altdock and start your accounts together.</h2><a class="btn pri" href="https://github.com/Carl-Miralpis/altdock/releases/latest">Download for Windows</a></div></div></div>
+</main>
+<footer><div class="wrap"><p>altdock is an independent project. Roblox is a trademark of Roblox Corporation, which is not affiliated with altdock.</p><span>Made by Carl Von Alexi Miralpis</span></div></footer>
+</body></html>
